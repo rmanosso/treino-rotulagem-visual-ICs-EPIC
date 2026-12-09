@@ -15,7 +15,7 @@ No VS Code, abra `EPIC_rotulagem_cega.ipynb` e escolha o kernel do `.venv`.
 
 ## Dados
 
-Os dados **não fazem parte deste repositório**. Baixe o EPIC na fonte original (Lopes et al., 2022) <!-- TODO: link do dataset -->.
+Os dados **não fazem parte deste repositório**. Baixe o EPIC na fonte original (Lopes et al., 2022) <(https://zenodo.org/records/6620655?preview_file=undefined)>.
 O notebook usa a pasta `Test Dataset`, que deve conter:
 
 ```
