@@ -1,0 +1,7 @@
+# Dependências do EPIC_rotulagem_cega.ipynb (Python 3.14)
+numpy
+pandas
+matplotlib
+ipywidgets
+# Kernel do Jupyter (fornece o IPython usado no notebook)
+ipykernel
