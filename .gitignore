@@ -1,0 +1,15 @@
+# Ambiente virtual
+.venv/
+
+# Configuração local (caminho dos dados de cada máquina)
+config.json
+
+# Dados do EPIC: não são versionados
+dados/
+
+# Resultados pessoais e arquivos gerados a partir dos dados
+resultados_rotulagem/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
