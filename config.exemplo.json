@@ -1,3 +1,4 @@
 {
-  "epic_root": "C:/caminho/para/EPIC/Test Dataset"
+  "epic_root": "C:/caminho/para/EPIC/Test Dataset",
+  "results_dir": "C:/caminho/para/methodology-lab/Estudos-ICA/outputs"
 }

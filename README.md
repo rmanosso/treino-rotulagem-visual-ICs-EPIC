@@ -28,11 +28,11 @@ Test Dataset/
 Indique onde essa pasta está de uma destas formas. O notebook tenta nesta ordem:
 
 1. **Variável de ambiente** `EPIC_ROOT`, por exemplo `$env:EPIC_ROOT = "D:\EPIC\Test Dataset"` antes de abrir o VS Code;
-2. **Arquivo `config.json`**: copie `config.exemplo.json` para `config.json` e edite `epic_root`. Esse arquivo é local e fica fora do Git;
+2. **Arquivo `config.json`**: copie `config.exemplo.json` para `config.json` e edite `epic_root` (pasta dos dados) e, se quiser, `results_dir` (onde salvar resultados; sem ela, usa `resultados_rotulagem/`). Esse arquivo é local e fica fora do Git;
 3. **Pasta padrão**: coloque os dados em `dados/Test Dataset/` dentro do projeto (também fora do Git).
 
-Na primeira execução o notebook varre os arquivos (≈49 mil) e gera `resultados_rotulagem/indice_teste.csv`.
-As respostas ficam em `resultados_rotulagem/`, que também não é versionado.
+Na primeira execução o notebook varre os arquivos (≈49 mil) e gera `indice_teste.csv` na pasta de resultados.
+As respostas e os cards ficam na pasta de resultados (`results_dir` do `config.json`, ou `resultados_rotulagem/`, que não é versionada).
 
 ## Referência
 
